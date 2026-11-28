@@ -55,6 +55,9 @@ alias P="python3"
 # aider
 alias eng="aider  --model deepseek/deepseek-v4-flash --no-stream  --no-show-model-warnings --no-auto-commits --yes-always"
 alias arc="aider --architect --model deepseek/deepseek-v4-pro  --editor-model deepseek/deepseek-v4-flash --no-stream --no-show-model-warnings"
+#----------------------------------------------------------------------------
+alias recode="code --remote ssh-remote+mutolo /home/andrea"
+#----------------------------------------------------------------------------
 
 # Claude
 alias clabare="claude --bare"
