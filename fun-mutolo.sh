@@ -11,6 +11,6 @@
 
 mutolo() {
   switch mutolo
-  ssh 192.168.1.1
+  ssh mutolo
   switch ernesto
 }

@@ -266,17 +266,19 @@ if [ -d "$KEYS_DIR" ]; then
 fi
 unset f
 
-keys_status() {
-  local k
-  for k in OPENAI_API_KEY GEMINI_API_KEY DEEPSEEK_API_KEY ANTHROPIC_API_KEY; do
-    if [ -n "${!k}" ]; then
-      printf '  %-20s set\n' "$k"
-    else
-      printf '  %-20s MISSING\n' "$k"
-    fi
+
+# =========================
+# tokens
+# =========================
+# Source every token file found in the tokens dir (also on adrive, so it is
+# simply absent on machines where that drive is not mounted).
+TOKENS_DIR="$HOME/adrive/tokens"
+if [ -d "$TOKENS_DIR" ]; then
+  for f in "$TOKENS_DIR"/*_token; do
+    [ -f "$f" ] && source "$f"
   done
-  [ -d "$KEYS_DIR" ] || printf '  (keys dir %s does not exist)\n' "$KEYS_DIR"
-}
+fi
+unset f
 
 export OLLAMA_API_BASE=http://mutolo:11434
 
