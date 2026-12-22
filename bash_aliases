@@ -33,6 +33,7 @@ alias oo="onlyoffice-desktopeditors"
 # -------------------------------------------------------------------------
 # Alias to specific files
 alias setting="vi ~/adrive/personal/andrea.txt"
+alias todo="vi ~/adrive/personal/todo.txt"
 # -----------------------------------------------------------------------------
 # Edit last created file in the CURRENT directory.
 # NOTE: single quotes are required, otherwise `ls` runs once when the alias is
